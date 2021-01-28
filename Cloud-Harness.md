@@ -39,7 +39,7 @@ pip install -r requirements.txt
 ```
 ### Generate deployment
 
-To generate a deployment, run `harness-deployment`. See [Deployment](wiki/Deployment) to know more.
+To generate a deployment, run `harness-deployment`. See [Deployment](Deployment) to know more.
 
 ### Create new REST application
 To create a new REST application, run `harness-application` from the root.
