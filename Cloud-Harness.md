@@ -1,4 +1,3 @@
-# CloudHarness
 CloudHarness is a base infrastructure facilitator for micro-service based applications deployed on Kubernetes.
 
 What building your cluster application with CloudHarness gives to you:
