@@ -1,3 +1,5 @@
+## Choosing Templates
+
 If you create a new application, you have to choose the underlying templates used for the application generation.
 
 Running `harness-application --help` will list the currently available templates:
@@ -16,18 +18,22 @@ optional arguments:
                         Add a template name. Available templates: - base (backend flask app based on openapi, always included) - webapp (webapp including backend and frontend) - db-postgres - db-neo4j - db-mongo
 ```
 
-## Backend
+## Available Templates
 
-* base (backend flask app based on openapi, always included
-* TODO: list technologies, information about WSGI serving with gunicorn
+### base
+
+* This template is always included.
+* The backend is a Python Flask application. 
+* The [Connexion](https://github.com/zalando/connexion) library maps the APIs from the OpenAPI definition to the Flask routing.
+* [Gunicorn](https://gunicorn.org/) is used to serve the Flask app 
 
 
-## Frontend
+### Webapp
 
-* webapp (webapp including backend and frontend)
+* Consisting of a Python backend (base) and a React web frontend
 
 
-## Databases
+### Databases
 
 * db-postgres
 * db-neo4j
