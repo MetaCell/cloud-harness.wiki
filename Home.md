@@ -44,24 +44,23 @@ Install requirements:
 pip install -r requirements.txt
 ```
 
-### Examples
-
-* Follow [Your First Application](Your-First-Application) to create a new application consisting of a frontend, backend and database.
-
-
 ### Generate deployment
 
 To generate a deployment, run `harness-deployment`. See [Deployment](Deployment) to know more.
 
 ### Create new REST application
 
-To create a new REST application, run `harness-application` from the root.
-[Application Templates](Application-Templates) gives a detailed overview of currently supported templates.
+* To create a new REST application, run `harness-application` from the root.
+* [Application Templates](Application-Templates) gives a detailed overview of currently supported templates.
 
 ### Generate server and client code from openapi
 To (re)generate the code for your applications, run `harness-generate` from the root.
 The script will look for all openapi applications, and regenerate the Flask server code and documentation.
 Note: the script will eventually override any manually modified file. To avoid that, define a file openapi-generator-ignore.
+
+### Examples
+
+* Follow [Your First Application](Your-First-Application) to create a new application consisting of a frontend, backend and database.
 
 
 ## Extend CloudHarness
