@@ -37,7 +37,7 @@ optional arguments:
 
 ### Databases
 
-Additionally, you can choose one of the following available database templates:
+Additionally, you can choose one of the following database templates:
 * `db-postgres` - [PostgreSQL](https://www.postgresql.org/), a relational database
 * `db-neo4j`- [Neo4J](https://neo4j.com/), a graph database
 * `db-mongo` - [MongoDB](https://www.mongodb.com/), a NoSQL document-based database
