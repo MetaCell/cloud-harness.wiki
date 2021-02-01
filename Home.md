@@ -49,7 +49,7 @@ To generate a deployment, run `harness-deployment`. See [Deployment](Deployment)
 
 ### Create new REST application
 To create a new REST application, run `harness-application` from the root.
-For a list of the available templates, see [templates](Application Templates).
+For a list of the available templates, see [templates](Application_Templates).
 
 ### Generate server and client code from openapi
 To (re)generate the code for your applications, run `harness-generate` from the root.
