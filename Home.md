@@ -60,7 +60,7 @@ Note: the script will eventually override any manually modified file. To avoid t
 
 ### Examples
 
-* (How-to-Create-an-Application) - Create a new application consisting of a frontend, backend and database.
+* [How to create a new application](How-to-Create-an-Application) - Create a new application consisting of a frontend, backend and database.
 
 
 ## Extend CloudHarness
