@@ -1,6 +1,6 @@
 ## Choosing Templates
 
-If you create a new application, you have to choose the underlying templates used for the application generation.
+If you create a new application, you can choose templates that are used to generate the application scaffold.
 
 Running `harness-application --help` will list the currently available templates:
 
