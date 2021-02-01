@@ -43,11 +43,18 @@ Install requirements:
 ```bash
 pip install -r requirements.txt
 ```
+
+### Examples
+
+* Follow [Your First Application](Your-First-Application) to create a new application consisting of a frontend, backend and database.
+
+
 ### Generate deployment
 
 To generate a deployment, run `harness-deployment`. See [Deployment](Deployment) to know more.
 
 ### Create new REST application
+
 To create a new REST application, run `harness-application` from the root.
 [Application Templates](Application-Templates) gives a detailed overview of currently supported templates.
 
