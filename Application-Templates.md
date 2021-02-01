@@ -25,7 +25,7 @@ optional arguments:
 * This template is always included.
 * The backend is a Python Flask application. 
 * The [Connexion](https://github.com/zalando/connexion) library maps the APIs from the OpenAPI definition to the Flask routing.
-* [Gunicorn](https://gunicorn.org/) is used to serve the Flask app 
+* [Gunicorn](https://gunicorn.org/) serves the Flask app with 2 workers. Depending on the application requirements, you can update the number of workers or choose a different [worker type](https://docs.gunicorn.org/en/stable/design.html).  
 
 
 ### Webapp
