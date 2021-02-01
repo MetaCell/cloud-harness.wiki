@@ -30,7 +30,7 @@ optional arguments:
 
 ### Webapp
 
-* The `webapp` template consists builds upon the `base` template extends it by a React frontend application.
+* The `webapp` template consists builds upon the `base` template extends it by a [React](https://reactjs.org/) frontend application.
 * The generated frontend bundle is served by the Python backend.
 * Per default, React is used as a frontend application, but you are free to choose a different frontend technology. 
 
