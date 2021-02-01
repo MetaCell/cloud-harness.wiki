@@ -1,7 +1,8 @@
 ## Description
 
 In the following we show how you can create a new application consisting of a React frontend, a Python Flask backend and a MongoDB.
-We assume that you are running a local minikube cluster.
+
+We assume that you are running a local K8s cluster with minikube and setup `kubectl`.
 
 
 ## Steps
