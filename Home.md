@@ -53,3 +53,4 @@ Below, we provide examples to guide you through specific scenarios that you migh
 ## Missing Topics
 
 * Configuration of `values.yaml` inside an application
+* Argo
