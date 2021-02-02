@@ -1,1 +1,0 @@
-* everything useful to know when working with Minikube
