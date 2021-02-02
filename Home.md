@@ -73,34 +73,6 @@ The script will look for all openapi applications, and regenerate the Flask serv
 ### Examples
 
 * [How to create a new application](How-to-Create-an-Application) - Create a new application consisting of a frontend, backend and database.
-
-
-## Extend CloudHarness
-CloudHarness is born to be extended. In order to extend CloudHarness you just need to mirror the folder structure:
-* **applications**: place here your custom applications, or override default ones
-* **deployment-configuration**: override the helm chart default values and templates
-* **infrastructure**: define base images to use in your application
-
-or simply copy the *blueprint* folder
-* `harness-deployment` - generate the helm chart to deploy on Kubernetes. 
-* `harness-application` - create a new CloudHarness REST application.
-* `harness-generate` - generates server and client code for all CloudHarness REST applications.
-
-
-## How to add a new CloudHarness custom application
-
-1. Add the application inside `applications/[APPLICATION_NAME]` with a Dockerfile in it
-1. Define *deploy/values.yaml* inside the file in order to specify custom values for the application
-1. (optional) define specific helm templates on *deploy/values.yaml*
-1. Run `harness-deployment`
-1. Define the helm templates for the application inside `deploy/templates`. In the helm template, it is recommended to use the automatically generated values `helm/ch/values.yaml`
-
-See more about the Helm chart installation in the specific [README](utilities/cloudharness-deploy/README.md).
-
-
-## How to add an external application
-
-A CloudHarness application can specify a Kubernetes deployment also using externally defined public images.
-Create a new CloudHarness application with the helm templates inside the *deploy* subdirectory
-
-
+* [Extend CloudHarness](Extend-CloudHarness)
+* [How to add a new custom application](How-to-add-a-new-CloudHarness-custom-application) -
+* [How to add an external application](How-to-add-an-external-application) - 
