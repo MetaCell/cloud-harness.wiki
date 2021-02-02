@@ -56,4 +56,5 @@ Below, we provide examples to guide you through specific scenarios that you migh
 * Example of overwriting global yaml configuration + table of available parameters
 * Configuration per Environment (dev, stage, prod)
 * Existing applications
-  * Argo
+  * Argo, workflows, common, jupyterhub, samples, sentry, volumemanager
+  * What is their purpose? Which of these are just POC and which do I definitely need? Not clear to a new user
