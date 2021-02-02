@@ -44,6 +44,14 @@ Install requirements:
 pip install -r requirements.txt
 ```
 
+### Local Development
+
+For local development you need to run your own Kubernetes cluster, we recommend to use [minikube](https://minikube.sigs.k8s.io/docs/) and follow their [Get Started](https://minikube.sigs.k8s.io/docs/start/) guide.
+
+Additionally, you need to install the CLI tool [`kubectl`](https://kubernetes.io/docs/tasks/tools/install-kubectl/) to interact with the cluster.
+
+Further reading: [Working with Minikube](Working-with-Minikube)
+
 ### Generate deployment
 
 To generate a deployment, run `harness-deployment`. See [Deployment](Deployment) to know more.
