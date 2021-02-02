@@ -48,3 +48,8 @@ Below, we provide examples to guide you through specific scenarios that you migh
 * [Kafka Configuration](Kafka-Configuration)
 * [Helm Charts](Helm-Charts)
 * [Databases](Databases)
+
+
+## Missing Topics
+
+* Configuration of `values.yaml` inside an application
