@@ -35,4 +35,5 @@ CloudHarness provides the following command line tools to help application scaff
 
 ## Further readings
 
+* [Get Started](Get-Started)
 * [Extend CloudHarness](Extend-CloudHarness)
