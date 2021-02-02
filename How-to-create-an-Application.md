@@ -12,7 +12,7 @@ Create a new application `awesomeapp` and select the templates `webapp` (fronten
 harness-application awesomeapp -t webapp -t mongo
 ```
 
-Create a deployment and generate a helm chart for your new application:
+Create a deployment which generates the helm chart for your new application:
 ```bash
 harness-deployment . -l -b -i awesomeapp
 ```
