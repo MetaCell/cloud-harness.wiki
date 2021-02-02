@@ -2,7 +2,7 @@ General steps:
 1. Install Minikube
 1. Initialize Minikube cluster
 1. Initialize Helm
-1. Install mnp-deploy Python package
+1. Install `cloud-harness` Python package
 1. Set up `kubectl` command line tool
 1. Set up the Docker registry
 1. Run the build script
