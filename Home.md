@@ -17,6 +17,7 @@ What building your cluster application with CloudHarness gives to you:
   * Submit batch and asynchronous workflows - based on Argo
   * Orchestrate Micro-services - based on Kafka
 
+
 ## Command line tools
 
 CloudHarness provides the following command line tools to help application scaffolding and deployment.
@@ -24,6 +25,13 @@ CloudHarness provides the following command line tools to help application scaff
 * `harness-deployment` - generate the helm chart to deploy on Kubernetes. 
 * `harness-application` - create a new CloudHarness REST application.
 * `harness-generate` - generates server and client code for all CloudHarness REST applications.
+
+
+## Get Started 
+
+The [Get Started](Get-Started) helps you to setup CloudHarness.
+
+Additionally, we provide examples below to guide you through specific scenarios.
 
 
 ## Examples
@@ -35,5 +43,4 @@ CloudHarness provides the following command line tools to help application scaff
 
 ## Further readings
 
-* [Get Started](Get-Started)
 * [Extend CloudHarness](Extend-CloudHarness)
