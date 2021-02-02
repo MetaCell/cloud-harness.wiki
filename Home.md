@@ -52,7 +52,8 @@ Below, we provide examples to guide you through specific scenarios that you migh
 
 ## Missing Topics
 
-* Configuration of `values.yaml` inside an application
-* Argo
-* Example of overwriting global yaml configuration
+* Configuration of `values.yaml` inside an application + table of available parameters
+* Example of overwriting global yaml configuration + table of available parameters
 * Configuration per Environment (dev, stage, prod)
+* Existing applications
+  * Argo
