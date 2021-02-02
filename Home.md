@@ -41,7 +41,7 @@ Below, we provide examples to guide you through specific scenarios that you migh
 * [How to add an external application](How-to-add-an-external-Application)
 
 
-## Further readings
+## Further Reading
 
 * [Extend CloudHarness](Extend-CloudHarness)
 * [Securing RESTful APIs with Keycloak](https://github.com/MetaCell/cloud-harness/wiki/Secure-RESTful-API-with-Keycloak-implementation-details)
