@@ -47,3 +47,4 @@ Below, we provide examples to guide you through specific scenarios that you migh
 * [Securing RESTful APIs with Keycloak](https://github.com/MetaCell/cloud-harness/wiki/Secure-RESTful-API-with-Keycloak-implementation-details)
 * [Kafka Configuration](Kafka-Configuration)
 * [Helm Charts](Helm-Charts)
+* [Databases](Databases)
