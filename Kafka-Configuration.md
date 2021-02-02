@@ -5,7 +5,7 @@
 - The files used by MNP Helm Chart related to Kafka deployment were generated using https://github.com/Yolean/kubernetes-kafka. They use Kustomize to produce different YAML deployment file flavours. In our case, we decided to go with an economic deployment `kubectl apply -k variants/scale-1`. 
 - We also deployed Yahoo Kafka Manager to have a UI access to the Kafka cluster. There is a Keycloak reverse proxy in front of Yahoo Kafka Manager, so proper credentials are required.
 
-## Configuration
+## Configuration (Outdated?)
 
 ### 1️⃣ Remember to set maxClientCnxns=100 in zookeeper.properties to avoid maxClient limit exceeded error.
 
