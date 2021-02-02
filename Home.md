@@ -54,13 +54,15 @@ Further reading: [Working with Minikube](Working-with-Minikube)
 
 ### Generate deployment
 
-To generate a deployment, run `harness-deployment`. See [Deployment](Deployment) to know more.
+To generate a deployment, run `harness-deployment`.
+
+Further reading: [Deployment](Deployment)
 
 ### Create new REST application
 
 To create a new REST application, run `harness-application` from the root.
 
-[Application Templates](Application-Templates) gives a detailed overview of currently supported templates.
+Further reading: [Application Templates](Application-Templates)
 
 ### Generate server and client code from openapi
 To (re)generate the code for your applications, run `harness-generate` from the root.
