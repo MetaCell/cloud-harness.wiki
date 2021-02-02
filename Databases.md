@@ -1,4 +1,4 @@
-## Databases
+## Configuring a Database
 
 See [Application Templates](Application-Templates) for a list of supported databases.
 
@@ -24,7 +24,7 @@ harness:
 `size`: Size of the persistent volume that the database container mounts, default is set to `1Gi`
 
 
-## Backups
+## Configuring Backups
 
 Per default, database backups are disabled. However, for production you can overwrite activate backups by overwriting the configuration.
 
