@@ -31,7 +31,7 @@ CloudHarness provides the following command line tools to help application scaff
 
 The [Get Started](Get-Started) helps you to setup CloudHarness.
 
-Additionally, we provide examples below to guide you through specific scenarios.
+Below, we provide examples to guide you through specific scenarios that you might face in the beginning.
 
 
 ## Examples
