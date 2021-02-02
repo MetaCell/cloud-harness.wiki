@@ -30,7 +30,7 @@ Per default, database backups are disabled. However, you can overwrite backups b
 
 **TODO:** Link to page explaining how to overwrite global values.
 
-You can find additional configuration fields in the generated `values.yaml`.
+You can find additional configuration fields in the generated `deployment/helm/values.yaml` once you deploy your applications.
 
 Backups are defined for `mongo` and `postgres` database in form of a [K8s CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) that creates a dump of the database and stores it in a different persistent volume on the same cluster.
 
