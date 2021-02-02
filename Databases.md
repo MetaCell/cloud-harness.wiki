@@ -26,7 +26,7 @@ harness:
 
 ## Configuring Backups
 
-Per default, database backups are disabled. However, you can overwrite backups by setting `backup.active` to `true`.
+Per default, database backups are disabled. However, you can overwrite backups by overwriting the `values-template.yaml`, as described in [Extend CloudHarness](Extend-CloudHarness#overwrite-helm-chart-configuration)
 
 You can find additional configuration fields in the generated `deployment/helm/values.yaml` once you deploy your applications.
 
