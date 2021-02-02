@@ -70,7 +70,7 @@ The script will look for all openapi applications, and regenerate the Flask serv
 
 **Note:** the script will eventually override any manually modified file. To avoid that, define a `.openapi-generator-ignore` file.
 
-### Examples
+## Examples
 
 * [How to create a new application](How-to-Create-an-Application)
 * [How to add a new custom application](How-to-add-a-new-CloudHarness-custom-application)
