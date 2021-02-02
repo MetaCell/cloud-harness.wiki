@@ -68,7 +68,7 @@ Further reading: [Application Templates](Application-Templates)
 To (re)generate the code for your applications, run `harness-generate` from the root.
 The script will look for all openapi applications, and regenerate the Flask server code and documentation.
 
-**Note:** the script will eventually override any manually modified file. To avoid that, define a file openapi-generator-ignore.
+**Note:** the script will eventually override any manually modified file. To avoid that, define a `.openapi-generator-ignore` file.
 
 ### Examples
 
