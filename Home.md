@@ -72,7 +72,7 @@ The script will look for all openapi applications, and regenerate the Flask serv
 
 ### Examples
 
-* [How to create a new application](How-to-Create-an-Application) - Create a new application consisting of a frontend, backend and database.
+* [How to create a new application](How-to-Create-an-Application)
 * [Extend CloudHarness](Extend-CloudHarness)
 * [How to add a new custom application](How-to-add-a-new-CloudHarness-custom-application) -
 * [How to add an external application](How-to-add-an-external-application) - 
