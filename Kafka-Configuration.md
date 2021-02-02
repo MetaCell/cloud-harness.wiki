@@ -1,4 +1,4 @@
-# Configure and deploy Kafka to k8s
+# Configure & Use Kafka
 
 ## Notes
 
