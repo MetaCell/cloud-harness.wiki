@@ -1,6 +1,6 @@
 # 🔒Securing RESTful APIs with Keycloak (KC) 🔒
 
-Note: this document is not a tutorial on how to secure an application on Cloud Harness/MNP. The aim is giving the CH developer an insight on how it's implemented. To see an example of a secured api, see samples application:
+Note: this document is not a tutorial on how to secure an application on Cloud Harness. The aim is giving the CH developer an insight on how it's implemented. To see an example of a secured api, see samples application:
 
 * https://github.com/MetaCell/cloud-harness/blob/develop/applications/samples/server/api_samples/controllers/auth_controller.py
 * https://github.com/MetaCell/cloud-harness/blob/d38fd902fbe489ee717507857810e436e4a6873f/applications/samples/api/samples.yaml#L16
