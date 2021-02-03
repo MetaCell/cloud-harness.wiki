@@ -57,8 +57,8 @@ environment first.
 
 With conda: 
 ```bash
-conda create --name osb python=3.7
-conda activate osb
+conda create --name ch python=3.7
+conda activate ch
 ```
 
 To install CloudHarness:
