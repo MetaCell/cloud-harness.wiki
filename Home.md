@@ -33,6 +33,8 @@ The [Get Started](Get-Started) helps you to setup CloudHarness.
 
 Below, we provide examples to guide you through specific scenarios that you might face in the beginning.
 
+The [Helm Chart Configuration](Helm-Chart-Configuration) page lists all parameters that you can overwrite to personalize your setup.
+
 
 ## Examples
 
