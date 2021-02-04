@@ -15,7 +15,7 @@ CloudHarness Helm Chart
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| apps | string | `"FILL_ME"` | Apps will be filled by a list of app configurations. |
+| apps | string | Will be filled automatically. | List of applications. |
 | backup.active | bool | `true` | Flag to enable/disable backups. |
 | backup.dir | string | `"/backups"` | Target directory of backups, the mount point of the persistent volume. |
 | backup.keep_days | string | `"7"` | Number of days to keep backups. |
