@@ -1,7 +1,7 @@
 Helm chart parameters.
 
 Updating the table directly in markdown in this editor is not very convenient due to line breaks.
-Tried to use Table formatter http://markdowntable.com/, to make it clearly arranged after one edits the table, but this is only helpful if the editor doesn't line break.
+Tried to use Table formatter http://markdowntable.com/, to make it clearly arranged after one edits the table, but this is only helpful if the editor doesn't do line breaks.
 
 Alternatives: 
 
