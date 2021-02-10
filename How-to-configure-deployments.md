@@ -1,14 +1,43 @@
 
-
-## Development/test pipelines
+## Deployment odel
+### Development/test pipelines
 The dev pipeline builds all images, deploys the helm chart, publishes the images with a given tag.
 
 ![CloudHarness - Dev Deployment Workflow](https://user-images.githubusercontent.com/46561561/107386264-f8e0a080-6af3-11eb-9cd2-e8045b273012.png)
 
-## Staging/production pipelines
+### Staging/production pipelines
 Production deployment pipelines reuses the images build on a previous dev pipeline and allows to publish with a definitive tag.
 
 ![CloudHarness - Production Deployment Workflow](https://user-images.githubusercontent.com/46561561/107386271-fa11cd80-6af3-11eb-8e1e-241fb6f00e36.png)
+
+## Command line commands
+
+To run a dev pipeline, first configure your kubectl env to use the cluster of choice.
+For example, with google cloud `gcloud container clusters get-credentials  MYCLUSTER --zone=us-central1-a`
+
+
+```bash
+REGISTRY=...
+NAMESPACE=...
+DOMAIN=...
+DEPLOYMENT_PUBLISH_TAG=...
+harness-deployment . cloud-harness -r $REGISTRY -d $DOMAIN -n $NAMESPACE --build --deploy -t $DEPLOYMENT_PUBLISH_TAG
+```
+
+This command will build all images, push the images on the given docker registry, create and deploy the helm chart
+
+To deploy the same image set on a staging environment, run without the --build flag on the same tag/registry:
+
+```bash
+REGISTRY=[SAME AS DEV]
+NAMESPACE=...
+DOMAIN=...
+DEPLOYMENT_PUBLISH_TAG=[SAME AS DEV]
+harness-deployment . cloud-harness -r $REGISTRY -d $DOMAIN -n $NAMESPACE --deploy -t $DEPLOYMENT_PUBLISH_TAG
+```
+
+The domain, and one of cluster and namespace will be different from the one used on the dev deployment.
+Additional final Docker and git tagging depicted in the stage/prod pipeline are not performed automatically by the script.
 
 
 ## Codefresh configuration
