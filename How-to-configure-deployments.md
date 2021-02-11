@@ -1,5 +1,5 @@
 
-## Deployment odel
+## Deployment model
 ### Development/test pipelines
 The dev pipeline builds all images, deploys the helm chart, publishes the images with a given tag.
 
