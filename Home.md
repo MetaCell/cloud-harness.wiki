@@ -46,6 +46,7 @@ The [Helm Chart Configuration](Helm-Chart-Configuration) page lists all paramete
 ## Further Reading
 
 * [Extend CloudHarness](Extend-CloudHarness)
+* [Application Configuration](Application-Configuration)
 * [Securing RESTful APIs with Keycloak](https://github.com/MetaCell/cloud-harness/wiki/Secure-RESTful-API-with-Keycloak-implementation-details)
 * [Kafka Configuration](Kafka-Configuration)
 * [Databases](Databases)
