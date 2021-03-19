@@ -1,0 +1,25 @@
+# What are workflows?
+
+Workflows can be seen as kind of structured batch operation running in the cluster using on-demand resources.
+Workflows are composed by one on one tasks and can be of the following types depending how the tasks are arranged:
+- Simple workflow with one task
+- Workflow with parallel tasks
+- Pipeline workflow with tasks running sequentially
+- Simple DAG (pipeline of parallel tasks)
+
+Tasks are Docker container executions managed by the workflows system. Any docker image can be used as a base for a task.
+
+
+# When do I need a workflow?
+- *Use on demand resources*: when the workflow runs it requests the amount of resources (e.g. cpu and memory) in the cluster, and frees the resources as soon it stops. This is usually the case for heavy computations.
+- *Specific technological stack*: a computational pipeline can require a specific technological stack and/or a specific (and possibly heavy) set of libraries. The base stack may be different from the one used on the main service (usually a Python Flask application). Even if the base stack is the same adding all the libraries in the main service may not be the best solution
+- Make asynchronous long operations
+
+# How to run workflows?
+Cloudharness allows to run workflows through [Argo workflows](https://github.com/argoproj/argo-workflows) providing the Argo installation and a Python library to run workflows programmatically.
+
+## High level Operations API
+
+## Create A custom task
+
+# How to monitor and debug my workflows?
