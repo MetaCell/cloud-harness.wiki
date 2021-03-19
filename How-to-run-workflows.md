@@ -36,8 +36,7 @@ def f():
     time.sleep(2)
     print('whatever')
 
-op = operations.ParallelOperation('test-parallel-op-', (tasks.PythonTask('p1', f), tasks.PythonTask('p2', f)),
-                                      `pod_context=operations.PodExecutionContext('a', 'b'))
+op = operations.ParallelOperation('test-parallel-op-', (tasks.PythonTask('p1', f), tasks.PythonTask('p2', f)))
 ```
 
 
