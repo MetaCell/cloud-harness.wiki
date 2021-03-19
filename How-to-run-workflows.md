@@ -20,6 +20,29 @@ Cloudharness allows to run workflows through [Argo workflows](https://github.com
 
 ## High level Operations API
 
+The cloudharness Operations api allows to easily run a workflow from Python.
+The pattern to run a workflow is the following:
+1. create the tasks
+1. Add the tasks to an operation object of the needed type
+1. Execute the operation
+
+Simple example of a parallel operation running Python code:
+
+```Python
+from cloudharness.workflows import operations, tasks
+
+def f():
+    import time
+    time.sleep(2)
+    print('whatever')
+
+op = operations.ParallelOperation('test-parallel-op-', (tasks.PythonTask('p1', f), tasks.PythonTask('p2', f)),
+                                      `pod_context=operations.PodExecutionContext('a', 'b'))
+```
+
+
+### Operations
+
 ## Create A custom task
 
 # How to monitor and debug my workflows?
