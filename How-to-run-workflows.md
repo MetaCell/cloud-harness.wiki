@@ -39,8 +39,22 @@ def f():
 op = operations.ParallelOperation('test-parallel-op-', (tasks.PythonTask('p1', f), tasks.PythonTask('p2', f)))
 ```
 
+### Operation types
+- _SyncOperation_ - returns the result directly with the execute method
+  - _DirectOperation_ - runs inside the service container (not on Argo). Does not have practical use other than testing
+    - **ResourceQueryOperation**
+    - **DataQueryOperation**
+  - **DistributedSyncOperation** - waits for the workflow to finish before returning
+  - **DistributedSyncOperationWithResults** - returns the result from the workflow. Uses a shared volume and a queue
 
-### Operations
+- _AsyncOperation_ - is made asynchronously in an Argo workflow. The workflow can be monitored during the execution
+  - **SingleTaskOperation**
+  - _CompositeOperation_
+    - **PipelineOperation** - takes a list of tasks running sequentially
+    - **ParallelOperation** - takes a list of tasks running in parallel
+    - **SimpleDagOperation** - simple Direct-Acyclic-Graph made from pipeline of parallel tasks
+
+### Task Types
 
 ## Create A custom task
 
