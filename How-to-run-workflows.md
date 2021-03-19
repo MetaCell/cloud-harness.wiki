@@ -55,7 +55,45 @@ op = operations.ParallelOperation('test-parallel-op-', (tasks.PythonTask('p1', f
     - **SimpleDagOperation** - simple Direct-Acyclic-Graph made from pipeline of parallel tasks
 
 ### Task Types
+- _InlinedTask_ - runs a script in a default image. No specific container configuration
+  - **PythonTask** - runs a Python function
+  - **BashTask** - runs a bash script
+- **ContainerizedTask** - runs in a Docker container. Any accessible Docker image can be used
+  - **CustomTask** - allows to specify a custom image. The image can be defined inside one of the applications
+  - **CommandBasedTask** - Run a single command in the default cloudharness container 
+  
 
-## Create A custom task
+## Create a custom task
+
+Custom tasks are specified inside an application as Dockerfiles.
+
+For example a task named "myapp-mytask" comes from:
+- applications
+  - myapp
+    - tasks
+      - mytask
+        Dockerfile
+
+The task can the be used as
+
+```Python
+my_task = tasks.CustomTask('print-file', 'myapp-mytask')
+op = operations.SingleTaskOperation('my-op-', my_task)
+op.execute()
+```
+
+## Passing parameters as env variables to tasks
+All additional named parameters added to a ContainerizedTask are converted into env variables in the container
+
+For example
+```Python
+my_task = tasks.CustomTask('print-file', 'myapp-mytask', env_variable1="my variable", env_variable2=1)
+op = operations.SingleTaskOperation('my-op-', my_task)
+op.execute()
+```
+
+## Use shared volumes
+Shared volumes are useful if we want to share data within a pipeline or to write data inside another existing volume within the cluster
 
 # How to monitor and debug my workflows?
+Workflows can be monitored through argo ui going to argo.[DOMAIN] or through command line with the [argo cli](https://argoproj.github.io/argo-workflows/cli/)
