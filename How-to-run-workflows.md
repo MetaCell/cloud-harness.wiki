@@ -97,3 +97,7 @@ Shared volumes are useful if we want to share data within a pipeline or to write
 
 # How to monitor and debug my workflows?
 Workflows can be monitored through argo ui going to argo.[DOMAIN] or through command line with the [argo cli](https://argoproj.github.io/argo-workflows/cli/)
+
+# More examples
+See the application samples controllers (application.samples.controllers.workflows_controller.py) for a practical case of a service using asynchronous and synchronous workflows as part of the api.
+Some examples are also available as unit tests.
