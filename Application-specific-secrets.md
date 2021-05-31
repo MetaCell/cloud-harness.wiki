@@ -6,6 +6,10 @@ Kubernetes Secrets let you store and manage sensitive information, such as passw
 
 **CloudHarness has build-in support for application specific kubernetes secrets.**
 
+The CH secrets will be mounted as data volumes to be used by a container in a Pod and will be auto updated on change. This means that a pod doesn't need to be restarted to "see" the new value(s)
+
+remark: an application has only access to it's "own" secrets
+
 ### Secret definition in CloudHarness
 
 Secrets are defined in the application values.yaml file in the `secrets` section under the `harness` section.
@@ -24,3 +28,16 @@ CloudHarness supports 3 ways for editing/maintenance of the secrets outside the 
 * Codefresh support, all secrets will be added to the codefresh deployment file(s) and can be set/overwritten through the codefresh variable configuration
 * Using Helm to set/overwrite the secret's value `helm ... --set apps.<appname>.harness.secrets.<secret>=<value>`
 * Using kubernetes secret edit `kubectl edit secret <secret>`
+
+### Secret usage in Python backend apps
+
+The CloudHarness python library (`cloudharness-common`) provides easy access to the CH secrets, just import `get_secrets` from `cloudharness.utils.secrets`.
+
+Example:
+```
+from cloudharness.utils.secrets import get_secret
+secret1_value = get_secret("Secret1")
+print(f"Secret1 = {secret1_value}")
+```
+
+Hint: make sure the secret's value is read on every use, remember that secrets can be changed "on the fly"
