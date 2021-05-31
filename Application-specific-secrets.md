@@ -14,9 +14,11 @@ Example
 [harness]
   [secrets]
     Secret1: <value>
+    SecondSecret:
+    third-secret:
 ```
 
-It can be a wise decision to store the secret's `<value>` outside the git(hub) repository and leave the secret's value `null` / ommit it.
+It is a wise decision to store the secret's `<value>` outside the git(hub) repository and leave the secret's value `null` / ommit it.
 
 CloudHarness supports 3 ways for editing/maintenance of the secrets outside the git(hub) repository:
 * Codefresh support, all secrets will be added to the codefresh deployment file(s) and can be set/overwritten through the codefresh variable configuration
