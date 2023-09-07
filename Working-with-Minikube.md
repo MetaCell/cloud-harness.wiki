@@ -213,7 +213,7 @@ Example
 ```
 
 ### Certificates
-By default, your browser won't access SSL secured applications. You can either ignore the errors (On Chrome use flag `--ignore-certificate-errors`) or manually trust the certificates located on `infrastructure/helm/mnp/certs`.
+By default, your browser won't access SSL secured applications. You can either ignore the errors (On Chrome use flag `--ignore-certificate-errors`) or manually trust the certificates located on `infrastructure/helm/certs`.
 
 ### Forward pods and services
 
